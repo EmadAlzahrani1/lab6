@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Likes, Dislikes & Comments</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Like / Dislike & Comment</h1>
+      <p class="hint">Your choice & comment are stored in cookies (this browser only).</p>
+    </header>
+
+    <main class="row">
+      <section class="card">
+        <h2>Your Reaction</h2>
+
+        <div class="controls">
+          <button id="likeBtn" class="like" aria-label="Like">
+            👍 Like <span class="count"><span id="likeCount">0</span></span>
+          </button>
+
+          <button id="dislikeBtn" class="dislike" aria-label="Dislike">
+            👎 Dislike <span class="count"><span id="dislikeCount">0</span></span>
+          </button>
+        </div>
+
+        <div class="comments card nested">
+          <h3>Comment</h3>
+          <div class="input-row">
+            <input id="commentInput" type="text" maxlength="240" placeholder="Write one comment…" />
+            <button id="submitComment">Submit</button>
+          </div>
+
+          <div id="commentsList" class="comments" aria-live="polite" aria-atomic="true"></div>
+        </div>
+
+        <div class="util-row">
+          <button id="resetBtn" class="reset">Reset my choice & comment</button>
+          <span id="toast" class="toast" role="status" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h2>How it works</h2>
+        <ul class="bullets">
+          <li>One vote per browser (stored in cookies).</li>
+          <li>One comment per browser (also in a cookie).</li>
+          <li>Use “Reset” to clear cookies and start over.</li>
+        </ul>
+      </aside>
+    </main>
+
+    <footer>
+      <small>Demo — vanilla HTML/CSS/JS • Cookie-based state</small>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+
+  
+</body>
+</html>
